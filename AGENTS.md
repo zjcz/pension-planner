@@ -4,7 +4,7 @@ Self-hosted pension tracking and retirement projection web app packaged as a sin
 
 ## Tech Stack
 - **Backend (`backend/`)**: Java 25, Spring Boot 3.5, Spring Security (stateless JWT in HttpOnly cookie `pp_jwt`), Spring Data JPA (Hibernate 6), SQLite (`sqlite-jdbc` + `SQLiteDialect`), Flyway, GraalVM native-image support.
-- **Frontend (`frontend/`)**: React 19, TypeScript, Vite 7, PrimeReact 10 (Lara theme), Tailwind CSS v4, TanStack React Query v5, Axios, Chart.js.
+- **Frontend (`frontend/`)**: React 19, TypeScript, Vite 8, PrimeReact 10 (Lara theme), Tailwind CSS v4, TanStack React Query v5, Axios, Chart.js.
 
 ## Build & Test Commands
 
